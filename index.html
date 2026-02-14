@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz San Valentín</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SECCIÓN 1 -->
+<section id="seccion1" class="seccion">
+    <h1>Feliz San Valentín ❤️</h1>
+    <p>
+        Hoy no es un día cualquiera.
+        Es una excusa más para recordarte
+        lo importante que eres para mí.
+    </p>
+    <button onclick="irASeccion2()">Continuar</button>
+</section>
+
+<!-- SECCIÓN 2 -->
+<section id="seccion2" class="seccion oculto">
+    <h2>Nuestros Momentos</h2>
+
+    <div class="galeria">
+        <img src="img/foto1.jpg">
+        <img src="img/foto2.jpg">
+        <img src="img/foto3.jpg">
+    </div>
+
+    <button onclick="volverASeccion1()">Anterior</button>
+    <button onclick="irASeccion3()">Seguir</button>
+    <button onclick="toggleMusica()">Pausar / Reanudar Música</button>
+
+</section>
+
+<!-- SECCIÓN 3 -->
+<section id="seccion3" class="seccion oculto">
+    <h2>
+        No es solo el 14.
+        Es cada momento contigo.
+        Y eso es lo que realmente importa.
+    </h2>
+
+    <button onclick="volverASeccion2()">Anterior</button>
+    <button onclick="toggleMusica()">Pausar / Reanudar Música</button>
+
+</section>
+
+<div id="corazones"></div>
+
+<audio id="musica" src="music/cancion.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
